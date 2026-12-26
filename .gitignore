@@ -1,0 +1,7 @@
+node_modules
+release
+vendor
+_art_raw
+_shots
+website
+*.log

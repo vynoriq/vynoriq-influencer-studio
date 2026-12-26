@@ -1,0 +1,71 @@
+{
+  "name": "vynoriq-influencer-studio",
+  "productName": "Vynoriq Influencer Studio",
+  "version": "0.1.0",
+  "description": "Make an AI character and film it in any place and outfit, on your own graphics card or with your own key.",
+  "author": "Vynoriq <support@vynoriq.com>",
+  "license": "MIT OR Apache-2.0",
+  "private": true,
+  "homepage": "https://vynoriq.com/",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/*.test.cjs\"",
+    "vendor": "node tools/get-vendor.mjs",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.vynoriq.influencerstudio",
+    "productName": "Vynoriq Influencer Studio",
+    "copyright": "Copyright 2026 Vynoriq",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "electronLanguages": [
+      "en-US"
+    ],
+    "files": [
+      "electron/**",
+      "ui/**",
+      "build/icon.png",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor",
+        "to": "vendor"
+      }
+    ],
+    "extraFiles": [
+      "THIRD_PARTY_NOTICES.txt",
+      "LICENSE-MIT",
+      "LICENSE-APACHE",
+      "NOTICE"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": false,
+      "createDesktopShortcut": true,
+      "shortcutName": "Vynoriq Influencer Studio",
+      "include": "build/installer.nsh",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallerSidebar": "build/uninstallerSidebar.bmp",
+      "artifactName": "Vynoriq-Influencer-Studio-Setup-${version}.exe"
+    }
+  }
+}

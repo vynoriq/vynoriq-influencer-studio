@@ -1,0 +1,16 @@
+/* The downloader against a small local server: resume after a cut, checksum, pause, remove with shared files. node --test test/ */
+const test = require('node:test'), assert = require('node:assert'), http = require('http'), fs = require('fs'), os = require('os'), path = require('path'), crypto = require('crypto');
+const FILES = require('../electron/models.json'), { createPacks, PACKS } = require('../electron/packs.cjs');
+const until = async (f, ms = 15000) => { const t = Date.now(); while (!f()) { if (Date.now() - t > ms) throw new Error('too slow'); await new Promise((r) => setTimeout(r, 20)); } };
+test('model list is complete', () => { for (const p of Object.values(PACKS)) for (const i of p.items) assert.ok(FILES.some((f) => f.id === i), i); for (const f of FILES) { assert.match(f.url, /^https:\/\/(huggingface\.co\/[^?]+\/resolve\/[0-9a-f]{40}\/|github\.com\/)/); if (!f.loose) assert.match(f.sha256, /^[0-9a-f]{64}$/); assert.ok(!/minimax|h3/i.test(f.url)); } });
+test('download, cut, resume, damage, remove', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'vis-packs-')), data = {}; let cut = 3, bad = 'ace', ranges = 0;
+  const srv = http.createServer((q, r) => { const id = q.url.slice(1), b = data[id], at = +(/bytes=(\d+)-/.exec(q.headers.range || '') || [0, 0])[1]; if (at) ranges++; r.writeHead(at ? 206 : 200, { 'content-length': b.length - at }); if (cut > 0) { cut--; r.write(b.subarray(at, at + 40000)); setTimeout(() => r.destroy(), 30); } else r.end(id === bad ? Buffer.alloc(b.length) : b.subarray(at)); }).listen(0); await new Promise((r) => srv.once('listening', r)); const port = srv.address().port;
+  for (const f of FILES) { if (f.unpack) { f.check = f.id; const t = f.unpack === 'engine' ? path.join(dir, 'engine', f.id) : path.join(dir, 'engine', 'ComfyUI_windows_portable', 'ComfyUI', 'custom_nodes', f.id); fs.mkdirSync(path.dirname(t), { recursive: true }); fs.writeFileSync(t, ''); fs.writeFileSync(t + '.ready', ''); continue; } data[f.id] = crypto.randomBytes(200000); f.size = 200000; f.sha256 = crypto.createHash('sha256').update(data[f.id]).digest('hex'); f.url = `http://127.0.0.1:${port}/${f.id}`; }
+  const p = createPacks({ getBase: () => dir, sevenZip: '', onChange() {} }), st = (k) => p.status().find((x) => x.id === k);
+  assert.equal(st('engine').state, 'ready'); p.start('video'); p.start('dance'); await until(() => !p.busy()); assert.equal(st('video').state, 'ready'); assert.equal(st('dance').state, 'ready'); assert.ok(ranges > 0, 'continued from the same place');
+  assert.deepEqual(fs.readFileSync(path.join(dir, 'models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors')), data.umt5);
+  p.start('music'); await until(() => !p.busy()); assert.match(st('music').error, /damaged/); assert.notEqual(st('music').state, 'ready'); bad = ''; p.start('music'); await until(() => !p.busy()); assert.equal(st('music').state, 'ready');
+  p.remove('dance'); assert.equal(st('dance').state === 'ready', false); assert.equal(st('video').state, 'ready', 'shared files stay');
+  p.start('photos'); p.pause('photos'); await until(() => !p.busy()); assert.equal(st('photos').error, ''); srv.close(); srv.closeAllConnections(); fs.rmSync(dir, { recursive: true, force: true });
+});

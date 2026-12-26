@@ -1,0 +1,213 @@
+[
+ {
+  "id": "zimage",
+  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+  "dest": "diffusion_models/z_image_turbo_bf16.safetensors",
+  "size": 12309866400,
+  "sha256": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Z-Image-Turbo"
+ },
+ {
+  "id": "qwen3",
+  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b.safetensors",
+  "dest": "text_encoders/qwen_3_4b.safetensors",
+  "size": 8044982048,
+  "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Z-Image-Turbo"
+ },
+ {
+  "id": "zvae",
+  "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors",
+  "dest": "vae/ae.safetensors",
+  "size": 335304388,
+  "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Z-Image-Turbo"
+ },
+ {
+  "id": "qedit",
+  "url": "https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF/resolve/0d33d9692b4b26212297240d87b0d4719aa4fd06/qwen-image-edit-2511-Q4_0.gguf",
+  "dest": "diffusion_models/qwen-image-edit-2511-Q4_0.gguf",
+  "size": 11852773984,
+  "sha256": "4b537c1e238f315fb4774e3ae677037b3d8bfde3e50a95d0b0a68dd9597b4f82",
+  "licence": "apache-2.0",
+  "repo": "unsloth/Qwen-Image-Edit-2511-GGUF"
+ },
+ {
+  "id": "qedit-lora",
+  "url": "https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/107d238d68b8387e32843d0b4a2e24ceb0d3ad86/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+  "dest": "loras/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+  "size": 849608296,
+  "sha256": "22226e8d05d354bb356627d428809f5afd7819399b077238a2b70a82883a904f",
+  "licence": "apache-2.0",
+  "repo": "lightx2v/Qwen-Image-Edit-2511-Lightning"
+ },
+ {
+  "id": "qvl",
+  "url": "https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+  "dest": "text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+  "size": 9384670680,
+  "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Qwen-Image"
+ },
+ {
+  "id": "qvae",
+  "url": "https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/vae/qwen_image_vae.safetensors",
+  "dest": "vae/qwen_image_vae.safetensors",
+  "size": 253806246,
+  "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Qwen-Image"
+ },
+ {
+  "id": "wan-high",
+  "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+  "dest": "diffusion_models/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+  "size": 8748151296,
+  "sha256": "8fc5f726ccf1214e43c6a599bdef1e63daf7fab06e71fb74081416c4b9ce200b",
+  "licence": "apache-2.0",
+  "repo": "QuantStack/Wan2.2-I2V-A14B-GGUF"
+ },
+ {
+  "id": "wan-low",
+  "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+  "dest": "diffusion_models/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+  "size": 8748151296,
+  "sha256": "54e2313ef7fbb169e72ab1d7cecdc90a04db01097c86f9f39097b8caacea50fb",
+  "licence": "apache-2.0",
+  "repo": "QuantStack/Wan2.2-I2V-A14B-GGUF"
+ },
+ {
+  "id": "wan-lora-high",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+  "dest": "loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+  "size": 1226977424,
+  "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-2.2"
+ },
+ {
+  "id": "wan-lora-low",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+  "dest": "loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+  "size": 1226977424,
+  "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-2.2"
+ },
+ {
+  "id": "umt5",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+  "dest": "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+  "size": 6735906897,
+  "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-2.1"
+ },
+ {
+  "id": "wan-vae",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/vae/wan_2.1_vae.safetensors",
+  "dest": "vae/wan_2.1_vae.safetensors",
+  "size": 253815318,
+  "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-2.1"
+ },
+ {
+  "id": "wan-animate",
+  "url": "https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/e7181fe1896b7f2ce34120d1a3663413548240d7/diffusion_models/wan_animate_2_distill_int8_convrot.safetensors",
+  "dest": "diffusion_models/wan_animate_2_distill_int8_convrot.safetensors",
+  "size": 16653175528,
+  "sha256": "d2e566ecac3f164cb1a6b63dc7d868d6678c9affa49fbceb3abe4f9458f89c8a",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-Animate-2"
+ },
+ {
+  "id": "clip-vision",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/clip_vision/clip_vision_h.safetensors",
+  "dest": "clip_vision/clip_vision_h.safetensors",
+  "size": 1264219396,
+  "sha256": "64a7ef761bfccbadbaa3da77366aac4185a6c58fa5de5f589b42a65bcc21f161",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/Wan-2.1"
+ },
+ {
+  "id": "seedvr2",
+  "url": "https://huggingface.co/numz/SeedVR2_comfyUI/resolve/09ced71023636e9bc8cdf9cdecfb2625d1e691e8/seedvr2_ema_3b_fp8_e4m3fn.safetensors",
+  "dest": "SEEDVR2/seedvr2_ema_3b_fp8_e4m3fn.safetensors",
+  "size": 3391544696,
+  "sha256": "3bf1e43ebedd570e7e7a0b1b60d6a02e105978f505c8128a241cde99a8240cff",
+  "licence": "apache-2.0",
+  "repo": "numz/SeedVR2_comfyUI"
+ },
+ {
+  "id": "seedvr2-vae",
+  "url": "https://huggingface.co/numz/SeedVR2_comfyUI/resolve/09ced71023636e9bc8cdf9cdecfb2625d1e691e8/ema_vae_fp16.safetensors",
+  "dest": "SEEDVR2/ema_vae_fp16.safetensors",
+  "size": 501324814,
+  "sha256": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+  "licence": "apache-2.0",
+  "repo": "numz/SeedVR2_comfyUI"
+ },
+ {
+  "id": "ace",
+  "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/checkpoints/ace_step_1.5_turbo_aio.safetensors",
+  "dest": "checkpoints/ace_step_1.5_turbo_aio.safetensors",
+  "size": 10025478736,
+  "sha256": "67b0f43aa5c51c840bd0228e6a935d8ff416ec87e5df2fc0637da17a561252bc",
+  "licence": "apache-2.0",
+  "repo": "Comfy-Org/ACE-Step-1.5"
+ },
+ {
+  "id": "comfyui",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.37.0/ComfyUI_windows_portable_nvidia.7z",
+  "size": 1925204508,
+  "sha256": "7805f634fab51f63a238aaf0cfe2a9833bb7c86ddfc8400a60919f44460d7d65",
+  "licence": "GPL-3.0",
+  "repo": "Comfy-Org/ComfyUI",
+  "unpack": "engine",
+  "folder": "ComfyUI_windows_portable",
+  "check": "ComfyUI_windows_portable/python_embeded/python.exe"
+ },
+ {
+  "id": "gguf-node",
+  "url": "https://github.com/city96/ComfyUI-GGUF/archive/6ea2651e7df66d7585f6ffee804b20e92fb38b8a.zip",
+  "size": 38051,
+  "loose": true,
+  "sha256": null,
+  "licence": "Apache-2.0",
+  "repo": "city96/ComfyUI-GGUF",
+  "unpack": "node",
+  "folder": "ComfyUI-GGUF",
+  "check": "ComfyUI-GGUF/__init__.py",
+  "pip": [
+   "gguf==0.19.0",
+   "sentencepiece==0.2.2",
+   "protobuf"
+  ]
+ },
+ {
+  "id": "seedvr2-node",
+  "url": "https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler/archive/f7362118d67db1045f4374428a0f5c814c7d0b7a.zip",
+  "size": 4864955,
+  "loose": true,
+  "sha256": null,
+  "licence": "Apache-2.0",
+  "repo": "numz/ComfyUI-SeedVR2_VideoUpscaler",
+  "unpack": "node",
+  "folder": "ComfyUI-SeedVR2_VideoUpscaler",
+  "check": "ComfyUI-SeedVR2_VideoUpscaler/inference_cli.py",
+  "pip": [
+   "omegaconf==2.4.0",
+   "diffusers==0.43.0",
+   "peft==0.22.0",
+   "rotary_embedding_torch==0.9.2",
+   "opencv-python-headless==4.14.0.94",
+   "gguf==0.19.0",
+   "matplotlib==3.11.2"
+  ]
+ }
+]

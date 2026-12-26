@@ -1,0 +1,107 @@
+Vynoriq Influencer Studio: open source parts and models
+======================================================
+
+INSIDE THE INSTALLER
+Electron 45.5.0, MIT, https://www.electronjs.org (with Chromium: LICENSE.electron.txt and LICENSES.chromium.html beside the app)
+FFmpeg, LGPL-3.0, separate programs and DLLs in resources/vendor/ffmpeg; licence, source and build scripts are named in SOURCE.txt there. You may replace them with your own build.
+7-Zip command line (7za.exe), LGPL-2.1 with parts under the BSD licence, https://www.7-zip.org, unchanged, in resources/vendor/7zip
+Inter typeface, SIL Open Font License 1.1, Copyright The Inter Project Authors, https://github.com/rsms/inter
+
+DOWNLOADED ONLY WHEN YOU PRESS DOWNLOAD
+These are not part of this app. They come from the pages below and keep their own licences.
+
+zimage: apache-2.0
+  https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_bf16.safetensors
+
+qwen3: apache-2.0
+  https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b.safetensors
+
+zvae: apache-2.0
+  https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors
+
+qedit: apache-2.0
+  https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF/resolve/0d33d9692b4b26212297240d87b0d4719aa4fd06/qwen-image-edit-2511-Q4_0.gguf
+
+qedit-lora: apache-2.0
+  https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/107d238d68b8387e32843d0b4a2e24ceb0d3ad86/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors
+
+qvl: apache-2.0
+  https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors
+
+qvae: apache-2.0
+  https://huggingface.co/Comfy-Org/Qwen-Image/resolve/1f12b17be14c89b026c51a91d67c32f84bb047bc/split_files/vae/qwen_image_vae.safetensors
+
+wan-high: apache-2.0
+  https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf
+
+wan-low: apache-2.0
+  https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/6c6717459277b9cd1f72579d78a0fd62a79e57dc/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf
+
+wan-lora-high: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-2.2/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors
+
+wan-lora-low: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-2.2/resolve/5df3a4a3ed0628002308022198249dbbbd045d09/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
+
+umt5: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
+
+wan-vae: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/vae/wan_2.1_vae.safetensors
+
+wan-animate: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/e7181fe1896b7f2ce34120d1a3663413548240d7/diffusion_models/wan_animate_2_distill_int8_convrot.safetensors
+
+clip-vision: apache-2.0
+  https://huggingface.co/Comfy-Org/Wan-2.1/resolve/ddc3310a3aea914622253a6ef0f14b114ef62f3d/split_files/clip_vision/clip_vision_h.safetensors
+
+seedvr2: apache-2.0
+  https://huggingface.co/numz/SeedVR2_comfyUI/resolve/09ced71023636e9bc8cdf9cdecfb2625d1e691e8/seedvr2_ema_3b_fp8_e4m3fn.safetensors
+
+seedvr2-vae: apache-2.0
+  https://huggingface.co/numz/SeedVR2_comfyUI/resolve/09ced71023636e9bc8cdf9cdecfb2625d1e691e8/ema_vae_fp16.safetensors
+
+ace: apache-2.0
+  https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/checkpoints/ace_step_1.5_turbo_aio.safetensors
+
+comfyui: GPL-3.0
+  https://github.com/Comfy-Org/ComfyUI/releases/download/v0.37.0/ComfyUI_windows_portable_nvidia.7z
+
+gguf-node: Apache-2.0
+  https://github.com/city96/ComfyUI-GGUF/archive/6ea2651e7df66d7585f6ffee804b20e92fb38b8a.zip
+
+seedvr2-node: Apache-2.0
+  https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler/archive/f7362118d67db1045f4374428a0f5c814c7d0b7a.zip
+
+ComfyUI is a separate program under GPL-3.0. The app starts it and talks to it over a local connection. Its source: https://github.com/Comfy-Org/ComfyUI
+The node packages also install public Python packages (gguf, sentencepiece, protobuf, omegaconf, diffusers, peft, rotary-embedding-torch, opencv-python-headless, matplotlib and what they need) from pypi.org.
+
+GOOGLE GEMINI
+Used only with your own key. Google's terms and prices apply. This app is not made or approved by Google.
+
+======================================================
+Inter: SIL OPEN FONT LICENSE Version 1.1 full text: https://openfontlicense.org
+7-Zip licence:
+
+The MIT License (MIT)
+
+Copyright (c) 2016 Vladimir Krivosheev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
